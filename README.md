@@ -1,152 +1,36 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:7C3AED,100:0EA5E9&height=220&section=header&text=Astitva%20Bhardwaj&fontSize=52&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20ML%20Builder%20%E2%80%A2%20Full-Stack%20Dev&descAlignY=58&animation=twinkling&fontColor=ffffff" width="100%"/>
-</p>
+# Astitva Bhardwaj
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=700&color=0EA5E9&center=true&vCenter=true&width=520&lines=Building+Multi-Agent+AI+Systems+%F0%9F%A4%96;LLM-powered+Applications+%E2%9A%A1;RAG+Pipelines+%26+Agentic+AI+%F0%9F%94%97;Predictive+ML+Models+%F0%9F%93%8A;FastAPI+Backends+%F0%9F%9A%80;Full-Stack+Products+that+feel+like+magic+%E2%9C%A8" alt="Typing SVG" />
-</p>
+I'm a developer and a 2nd-year BCA student at the University of Lucknow, India. I work as a software development apprentice at Devalok, mostly in TypeScript, and contribute to open source in Rust and Python.
 
-<p align="center">
-  <a href="https://profile-banner.vercel.app/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20View%20Interactive%20Banner-0EA5E9?style=for-the-badge&logoColor=white" alt="Live Banner"/>
-  </a>
-</p>
+## Open source
 
----
+| Project | What it is | Merged |
+| :-- | :-- | :-- |
+| [rust-lang/triagebot](https://github.com/rust-lang/triagebot/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | The bot that runs Rust's GitHub workflow | [Ping the team even when adding the label fails](https://github.com/rust-lang/triagebot/pull/2634), [report ambiguous prefixes when resolving concerns](https://github.com/rust-lang/triagebot/pull/2610), [fix the test build on Windows](https://github.com/rust-lang/triagebot/pull/2607) |
+| [pgmoneta/pgmoneta_mcp](https://github.com/pgmoneta/pgmoneta_mcp/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | MCP server for PostgreSQL backups | [Add `azure_ls` to list a server's backup objects in Azure](https://github.com/pgmoneta/pgmoneta_mcp/pull/287) |
+| [metacall/core](https://github.com/metacall/core/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | Call code across programming languages | [Fix a dead curl download that failed every MSVC Windows CI job](https://github.com/metacall/core/pull/1024) |
+| [usestrix/strix](https://github.com/usestrix/strix/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | AI penetration testing | [Prevent corrupted CSV and Markdown files after a crash](https://github.com/usestrix/strix/pull/631) |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | AI search agent | [Keep the user's chosen sources when a search retries](https://github.com/mvanhorn/last30days-skill/pull/795), [pass missing Trustpilot settings on retry](https://github.com/mvanhorn/last30days-skill/pull/794) |
+| [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | AI agent for CI/CD reliability | [Security fix: stop unauthorized Telegram users from resetting a session with `/new`](https://github.com/Tracer-Cloud/opensre/pull/3789) |
+| [muellerberndt/cadence](https://github.com/muellerberndt/cadence/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | Neural network library | [Add strict typing, direct tests and checks that run every docs example](https://github.com/muellerberndt/cadence/pull/47), [finish typing `record_ports`](https://github.com/muellerberndt/cadence/pull/48) |
+| [ProgrammerKR/ProXPL](https://github.com/ProgrammerKR/ProXPL/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip) | Programming language | [Add a validation library](https://github.com/ProgrammerKR/ProXPL/pull/23), [fix how the `implements` keyword is read](https://github.com/ProgrammerKR/ProXPL/pull/22) |
 
-## 💫 About Me
+**At work and university**
 
-* 🤖 Building AI Agents, RAG Systems, and LLM-powered applications
-* 📊 Passionate about Machine Learning, Predictive Analytics & Data Science
-* 🌐 Interested in Backend Engineering, FastAPI, Flask & Cloud Deployment
-* 🏆 2nd Place – Campus to Cloud (AWS Automation)
-* 📍 Student Coordinator – Training & Placement Cell, University of Lucknow
-* 🌱 Currently exploring LangGraph, MCP, Serverless AI, and scalable agent orchestration
-* 💬 Ask me about Python, FastAPI, Gemini API, Machine Learning, React, or AI architecture
-* ⚡ Fun Fact: I love building AI products that feel like magic while remaining practical.
+- [Shilp Sutra](https://github.com/devalok-design/shilp-sutra/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip), Devalok's open source React design system: 21 merged PRs, including [keyboard navigation in the tree view](https://github.com/devalok-design/shilp-sutra/pull/389), [combobox selection with Enter](https://github.com/devalok-design/shilp-sutra/pull/388) and [sidebar accessibility](https://github.com/devalok-design/shilp-sutra/pull/380).
+- [Life Robo](https://github.com/Life-Robo-Robotics-Club/Life-Robo/pulls?q=is%3Apr+is%3Amerged+author%3Abastitva0-blip), the University of Lucknow robotics club: 6 merged PRs, including [the club website and admin panel](https://github.com/Life-Robo-Robotics-Club/Life-Robo/pull/12).
 
----
+## Projects
 
-# 🌐 Connect with Me
+- **[LkoMetro](https://github.com/bastitva0-blip/LKOMETRO)**: an unofficial Lucknow Metro app with route planning, fares and station search. It works offline.
+- **[rfcbot-usage](https://github.com/bastitva0-blip/rfcbot-usage)**: counts how `@rfcbot` commands are used across the rust-lang GitHub organisations.
+- **[Urban Congestion API](https://github.com/bastitva0-blip/urban-congestion-api)**: a FastAPI and PostGIS service that predicts traffic congestion from GPS data.
+- **[KisanMind](https://github.com/bastitva0-blip/kishanmind)**: an assistant for Indian farmers that sends each question to a specialist agent.
 
-<p align="left">
-<a href="https://github.com/bastitva0-blip"><img src="https://skillicons.dev/icons?i=github"/></a>
-<a href="https://linkedin.com/in/astitva-bhardwajlu"><img src="https://skillicons.dev/icons?i=linkedin"/></a>
-<a href="https://astitva.itsfolio.tech"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="mailto:bhardwajastitvaworkmail@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/sponsors/bastitva0-blip"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white"/></a>
-</p>
+## Tools I use
 
+TypeScript, React, Next.js, Python, FastAPI, Rust, PostgreSQL, MCP
 
+## Contact
 
----
-
-# 🛠️ Languages & Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,html,css,tailwind,vite,nodejs,fastapi,flask,mongodb,postgres,firebase,docker,aws,gcp,git,github,vscode,linux,bash,postman,tensorflow&perline=8"/>
-</p>
-
-<p align="center">
-Machine Learning • LangChain • LangGraph • Agentic AI • RAG • Google Gemini • Scikit-Learn • Pandas • NumPy • Matplotlib • Seaborn • Plotly
-</p>
-
----
-
-# 🚀 Featured Projects
-
-### 🧠 GitScope AI
-
-A Multi-Agent GitHub code review extension powered by LangGraph that automatically analyzes repositories, detects best practices, and generates architecture diagrams.
-
-[→ View Project](https://github.com/bastitva0-blip/GITSCOPE-AI-EXTENSION)
-
----
-
-### 🛡 TruthLens
-
-AI-powered News Authenticity Verifier using Google Gemini 2.0 Flash capable of forensic fact-checking, bias detection, and claim-level verification.
-
-[→ View Project](https://github.com/bastitva0-blip/TruthLens-AI-Powered-NewsAuthenticity-Verifier-)
-
----
-
-### 🚇 LkoMetro
-
-Offline-first Progressive Web App helping commuters navigate the Lucknow Metro with smart routing, fare calculation, and simulated live train tracking.
-
-[→ View Project](https://github.com/bastitva0-blip/LKOMETRO)
-
----
-
-### 📊 Aadhaar Predictive Placement Framework
-
-Machine Learning platform predicting Aadhaar center demand using Random Forest models trained on 1.5M+ transaction records.
-
-[→ View Project](https://github.com/bastitva0-blip/aadhaar-predictive-placement-framework)
-
----
-
-### 🌾 KishanMind
-
-AI-powered agricultural intelligence platform helping farmers with crop advisory, disease detection, and market insights.
-
-[→ View Project](https://github.com/bastitva0-blip/kishanmind)
-
----
-
-### 🚦 Urban Congestion Prediction API
-
-Production-ready FastAPI service using PostGIS and Gradient Boosting to predict urban traffic congestion from real-time GPS telemetry.
-
-[→ View Project](https://github.com/bastitva0-blip/urbancongestionsystemusingfastapi)
-
----
-
-
-# 📈 GitHub Stats
-
-<p align="center">
-  <img src="./profile-stats/stats.svg" alt="GitHub Stats"/>
-  <img src="./profile-stats/top-langs.svg" alt="Top Languages"/>
-</p>
-
-
-
-
-
----
-
-# 📈 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=bastitva0-blip\&theme=tokyo-night)
-
----
-
-# 🐍 Contribution Snake
-
-![Snake animation](https://github.com/bastitva0-blip/bastitva0-blip/blob/output/github-contribution-grid-snake.svg)
-
----
-
-# 📚 Currently Learning
-
-* Multi-Agent AI Systems
-* LangGraph Workflows
-* Model Context Protocol (MCP)
-* Kubernetes
-* Advanced Backend Engineering
-* Distributed Systems
-* LLM Evaluation Frameworks
-
----
-
-# 💡 Quote
-
-> *"Great software isn't built by writing more code — it's built by solving the right problems."*
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:0EA5E9,100:7C3AED&height=120&section=footer" width="100%"/>
-</p>
+[Portfolio](https://astitva.itsfolio.tech) · [LinkedIn](https://linkedin.com/in/astitva-bhardwajlu) · [Email](mailto:bhardwajastitvaworkmail@gmail.com)
