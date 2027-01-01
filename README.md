@@ -2,6 +2,14 @@
 
 I'm a developer and a 2nd-year BCA student at the University of Lucknow, India. I work as a software development apprentice at Devalok, mostly in TypeScript, and contribute to open source in Rust and Python.
 
+## Lemnos
+
+**[Lemnos](https://github.com/bastitva0-blip/lemnos)** is the signal fire for your coding agents. When you run several Claude Code sessions at once, it shows which one needs you, lets you answer its permission requests, and tracks what the work costs, all from the system tray.
+
+[![Lemnos showing coding agent sessions, with the ones waiting for approval on top](https://raw.githubusercontent.com/bastitva0-blip/lemnos/main/screenshots/sessions-dark.png)](https://github.com/bastitva0-blip/lemnos)
+
+It runs entirely on your machine, with no account and no telemetry. Built with Rust, Tauri, React and TypeScript for Windows and macOS. Open source under the MIT license.
+
 ## Open source
 
 | Project | What it is | Merged |
