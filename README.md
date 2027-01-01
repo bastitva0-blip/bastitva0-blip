@@ -10,6 +10,8 @@ I'm a developer and a 2nd-year BCA student at the University of Lucknow, India. 
 
 It runs entirely on your machine, with no account and no telemetry. Built with Rust, Tauri, React and TypeScript for Windows and macOS. Open source under the MIT license.
 
+**[Download Lemnos](https://github.com/bastitva0-blip/lemnos/releases/latest)** · [How it works](https://github.com/bastitva0-blip/lemnos#how-approvals-work)
+
 ## Open source
 
 | Project | What it is | Merged |
